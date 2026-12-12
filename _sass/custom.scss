@@ -22,7 +22,6 @@ header a,
 header a *,
 nav a,
 nav a *,
-.masthead a,
 .site-header a,
 .page-header a,
 .top-bar a {
@@ -38,9 +37,6 @@ nav a *,
 /* Hover color */
 header a:hover,
 nav a:hover,
-.masthead a:hover {
-  color: #7e92a3 !important;
-}
 
 /* Make body and page full height */
 html, body {
@@ -128,33 +124,6 @@ div.navigation-row span {
   vertical-align: center;    /* align container with text */
 }
 
-.masthead a, 
-.masthead__menu-item { 
-  color: #444a4f !important;
-  position: relative !important; /* enable positional adjustment */ 
-  text-align: left !important; /* align text left */ 
-  padding: 0.3rem 0.4rem !important; 
-  margin: 0 0.4rem !important; /* controls distance between items */ 
-} 
-.masthead__menu-item.active > a { 
-  background-color: #9abbd6 !important; 
-  border-radius: 2px !important; } 
-
-.masthead { 
-  position: relative !important; 
-  background-color: #e1eefa !important; 
-  justify-content: flex-start !important; 
-  margin-left: 0 !important; 
-  margin-top: 2rem !important; 
-  height: 0rem !important; 
-  z-index: 9998 !important; 
-} /* Hide the default site title in masthead */ 
-
-.masthead__menu-item--lg.persist { 
-  display: none !important; 
-  margin-right: 0 !important; 
-}
-
 .top-bio {
   position: absolute !important;  // or fixed if you want it always visible
   top: 0 !important;            // anchor at top
@@ -228,21 +197,6 @@ div.navigation-row span {
   .flex-row {
     justify-content: flex-start; /* left-align on small screens */
     gap: 1rem !important;        /* reduce gap */
-  }
-  .masthead {
-  justify-content: flex-start !important;
-  margin-left: 0 !important;
-  margin-top: 4.2rem !important;
-  height: 0rem !important;
-  z-index: 9998 !important;
-  }
-  .masthead__menu-item {
-    position: static !important; /* remove relative positioning */
-    left: 0 !important;          /* reset nudge */
-    text-align: left !important; /* align text left */
-    font-size:10pt !important;
-    z-index: 9997 !important;
-    margin: 0 0.1rem !important;   /* controls distance between items */ 
   }
   #main {
     margin-left: 0rem !important;
