@@ -147,7 +147,7 @@ div.navigation-row span {
   justify-content: flex-start !important; 
   margin-left: 0 !important; 
   margin-top: 2rem !important; 
-  height: 3.2rem !important; 
+  height: 0rem !important; 
   z-index: 9998 !important; 
 } /* Hide the default site title in masthead */ 
 
@@ -160,10 +160,10 @@ div.navigation-row span {
   position: absolute !important;  // or fixed if you want it always visible
   top: 0 !important;            // anchor at top
   width: 200% !important;
-  height: 5.7rem !important;
+  height: 8rem !important;
   background: #fff !important;
   padding: 1rem 1rem;
-  border-bottom: 0.1rem solid #cce7ff !important;
+  border-bottom: 0.1rem solid #fff !important;
   display: flex;
   align-items: center;
   gap: 1.5rem;
@@ -235,7 +235,7 @@ div.navigation-row span {
   justify-content: flex-start !important;
   margin-left: 0 !important;
   margin-top: 4.2rem !important;
-  height: 3.4rem !important;
+  height: 0rem !important;
   z-index: 9998 !important;
   }
   .masthead__menu-item {
